@@ -92,7 +92,7 @@ jobs:
           cache: true
 
       - name: Install test dependencies
-        run: deno install
+        run: deno install --no-lock
 
       - name: Check types
         run: deno check src tests --sloppy-imports
