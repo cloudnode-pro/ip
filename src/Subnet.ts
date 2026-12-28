@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU Lesser General Public License along with @cldn/ip.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-import { IP, IPAddress, Network } from "./index.js";
+import { type IP, IPAddress, type Network } from "./index.js";
 
 /**
  * Represents an address range subnetwork of Internet Protocol (IP) addresses.
