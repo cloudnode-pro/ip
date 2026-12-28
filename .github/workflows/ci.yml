@@ -87,9 +87,12 @@ jobs:
 
       - name: Install Deno
         uses: denoland/setup-deno@v2
+        with:
+          deno-version: ^2.9.10
+          cache: true
 
       - name: Install test dependencies
-        run: deno install
+        run: deno install --no-lock
 
       - name: Check types
         run: deno check src tests --sloppy-imports

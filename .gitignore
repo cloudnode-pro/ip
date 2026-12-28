@@ -3,6 +3,7 @@ dist/
 docs/api/
 docs/.vitepress/dist/
 docs/.vitepress/cache/
+.vitest/
 coverage/
 html/
 tsconfig.tsbuildinfo

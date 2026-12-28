@@ -1,5 +1,5 @@
 /*!
- * Copyright © 2024–2025 Cloudnode OÜ.
+ * Copyright © 2024–2026 Cloudnode OÜ.
  *
  * This file is part of @cldn/ip.
  *
@@ -14,7 +14,7 @@
  * You should have received a copy of the GNU Lesser General Public License along with @cldn/ip.
  * If not, see <https://www.gnu.org/licenses/>.
  */
-import { IP, IPv4, IPv6 } from "./index.js";
+import { type IP, IPv4, IPv6 } from "./index.js";
 
 /**
  * Represents an Internet Protocol (IP) address.
